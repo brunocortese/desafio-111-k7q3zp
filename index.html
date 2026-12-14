@@ -305,6 +305,20 @@ ul.x li::before{content:"✕";position:absolute;left:0;top:9px;width:22px;height
 .warnbox{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:18px;background:rgba(155,123,255,.1);border:1px solid rgba(155,123,255,.35);font-size:14px;color:#e2dbff}
 .warnbox .ic{font-size:22px}
 
+/* ---------- cardápio v3 ---------- */
+.rev{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:800;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:rgba(34,228,255,.12);color:var(--cyan);border:1px solid rgba(34,228,255,.3)}
+.meal ol li .tip{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}
+.shake{border-color:rgba(255,63,210,.35);background:linear-gradient(135deg,rgba(255,63,210,.12),rgba(155,123,255,.08) 60%,rgba(255,255,255,.03))}
+.shake .shk{display:flex;gap:14px;align-items:flex-start}
+.shake .shk>.ic{font-size:32px;line-height:1}
+.shake h3{margin-bottom:6px;flex-wrap:wrap}
+.shake p{font-size:14.5px;color:#e4e8f5}
+.shake .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.shake .pill{display:inline-block;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:rgba(198,255,61,.12);color:var(--lime)}
+.shake .pill.cy{background:rgba(34,228,255,.14);color:var(--cyan)}
+.shake .pill.vi{background:rgba(255,63,210,.14);color:#ff9ae6}
+ul.rules.compact li{padding:9px 0}
+
 /* ---------- footer / misc ---------- */
 footer{text-align:center;padding:36px 0 12px;color:var(--dim);font-size:12.5px}
 footer .big{font:900 clamp(30px,9vw,64px)/1 var(--disp);letter-spacing:-.04em;text-transform:uppercase;margin-bottom:12px;opacity:.9}
@@ -476,7 +490,7 @@ footer .big{font:900 clamp(30px,9vw,64px)/1 var(--disp);letter-spacing:-.04em;te
 
 <!-- ================= CARDÁPIO ================= -->
 <section id="cardapio">
-  <div class="sh"><div><div class="eyebrow">03 · Comida</div><h2>Cardápio <span class="gt">do Piaf</span></h2><p>Dias de comer · gordura só para dar sabor.</p></div></div>
+  <div class="sh"><div><div class="eyebrow">03 · Comida</div><h2>Cardápio <span class="gt">do Piaf</span></h2><p>Dias de comer · gordura só para dar sabor.</p><span class="rev">✏️ Cardápio revisado em 14/12 10:02</span></div></div>
   <div class="macro mt" style="margin-bottom:14px">
     <div><span class="num gt">~140 g</span><small>proteína / dia</small></div>
     <div><span class="num gt2">&lt; 20 g</span><small>carboidrato / dia</small></div>
@@ -484,40 +498,62 @@ footer .big{font:900 clamp(30px,9vw,64px)/1 var(--disp);letter-spacing:-.04em;te
   </div>
   <div class="grid g2">
     <div class="card meal">
-      <div class="mh"><span class="ic">🍗</span><h3>Almoço</h3><span class="p">~75–80 g proteína</span></div>
+      <div class="mh"><span class="ic">🥩</span><h3>Almoço</h3><span class="p">~75–80 g proteína</span></div>
       <div class="esc">Escolha um</div>
       <ol>
-        <li>250 g de frango assado sem pele de padaria com folhas, pepino, tomate, limão, 1 colher de chá de azeite e 20 g de parmesão ralado</li>
-        <li>250 g de alcatra ou patinho grelhado com brócolis ou abobrinha na chapa</li>
-        <li>250 g de tilápia ou pescada com salada de folhas e limão</li>
+        <li>250 g de patinho ou alcatra grelhados, com brócolis ou abobrinha e vinagrete</li>
+        <li>Picadinho: 250 g de patinho moído refogado no tomate <small class="tip">úmido, fácil de mastigar</small></li>
+        <li>250 g de camarão salteado no alho, com 2 colheres de guacamole e folhas</li>
+        <li>250 g de peito de frango desfiado, com 2 colheres de guacamole, folhas e limão</li>
       </ol>
     </div>
     <div class="card meal dinner">
-      <div class="mh"><span class="ic">🌙</span><h3>Jantar</h3><span class="p">~60 g proteína</span></div>
+      <div class="mh"><span class="ic">🌙</span><h3>Jantar</h3><span class="p">~40 g proteína + shake</span></div>
       <div class="esc">Escolha um</div>
       <ol>
-        <li>2 latas de atum em água escorridas com tomate, cebola roxa, limão, salsinha e 40 g de trança em cubos</li>
-        <li>4 ovos mexidos com 120 g de frango desfiado e 20 g de queijo</li>
-        <li>Dois espetinhos de carne no restaurante com vinagrete, sem farofa</li>
+        <li>200 g de filé-mignon suíno com mostarda Dijon e abobrinha</li>
+        <li>2 latas de atum com tomate, cebola roxa, limão e salsinha</li>
+        <li>2 espetinhos de carne com vinagrete, sem farofa</li>
+        <li>4 ovos mexidos com 20 g de queijo</li>
       </ol>
+    </div>
+  </div>
+  <div class="card shake mt">
+    <div class="shk">
+      <span class="ic">🥤</span>
+      <div>
+        <h3>Shake da Nutrata <span class="k">em uma das refeições</span></h3>
+        <p>30 g de Nutrata Premium 2W Whey morango + 50 g de morango congelado + 200 ml de água + gelo</p>
+        <div class="chips"><span class="pill">22 g proteína</span><span class="pill cy">~8 g carboidrato</span><span class="pill vi">1 por dia com morango</span></div>
+        <p class="small">Máximo 2 doses por dia, sempre batidas com água, nunca com leite.</p>
+      </div>
     </div>
   </div>
   <div class="grid g2 mt">
     <div class="card">
-      <h3>🚫 O que sai</h3>
+      <h3>📏 Regras do cardápio</h3>
+      <ul class="rules compact">
+        <li><span class="ri">🥑</span><div><b>Guacamole</b>No máximo 2 colheres por refeição.</div></li>
+        <li><span class="ri">🧀</span><div><b>Trança</b>No máximo 40 g por dia.</div></li>
+        <li><span class="ri">🥤</span><div><b>Nutrata</b>No máximo 2 doses por dia, sempre com água, nunca com leite.</div></li>
+      </ul>
+      <h3 style="margin-top:14px">🚫 O que sai</h3>
       <ul class="x">
         <li>Paçoca zero (maltitol)</li>
-        <li>Na salada de restaurante: sem cranberry, milho crocante, coco, abóbora e croutons; proteína em dobro; tahine só 1 colher</li>
-        <li>Trança no máximo 40 g/dia</li>
-        <li>Nada de geleia ou fruta até sábado</li>
+        <li>Frutas, exceto o morango do shake</li>
+        <li>Geleia, até sábado</li>
       </ul>
+      <div class="warnbox mt"><span class="ic">🏁</span><div><b>Quebra do jejum · quinta 17/12</b><br>Shake da Nutrata <b style="display:inline;color:inherit;text-transform:none;letter-spacing:0">sem morango</b>, junto de ovos ou peixe, com menos de 10 g de carboidrato.</div></div>
     </div>
     <div class="card">
       <h3>🛒 Compras rápidas</h3>
       <ul class="check">
-        <li><label><input type="checkbox" data-k="compras-frango"><span>1 frango assado</span></label></li>
-        <li><label><input type="checkbox" data-k="compras-ovos"><span>1 dúzia de ovos cozidos</span></label></li>
-        <li><label><input type="checkbox" data-k="compras-atum"><span>4 latas de atum</span></label></li>
+        <li><label><input type="checkbox" data-k="compras-carne"><span>Patinho ou alcatra<small>ou camarão; peito de frango só com guacamole</small></span></label></li>
+        <li><label><input type="checkbox" data-k="compras-suino"><span>Filé-mignon suíno</span></label></li>
+        <li><label><input type="checkbox" data-k="compras-ovos"><span>Ovos</span></label></li>
+        <li><label><input type="checkbox" data-k="compras-atum"><span>Atum</span></label></li>
+        <li><label><input type="checkbox" data-k="compras-morango"><span>Morango congelado</span></label></li>
+        <li><label><input type="checkbox" data-k="compras-abacate"><span>Abacate / guacamole</span></label></li>
       </ul>
       <p class="small">Laticínios só integrais · sem stevia.</p>
     </div>
@@ -616,12 +652,12 @@ footer .big{font:900 clamp(30px,9vw,64px)/1 var(--disp);letter-spacing:-.04em;te
 
   var DAYS=[
     {d:14,dow:'Seg',title:'Come + treino',meta:114.6,kind:'train',tags:[['train','🏋️ Treino'],['eat','🍗 Come']],
-     items:[['pesagem','Pesagem em jejum: 114,5 kg','08:47, em jejum, após evacuar · partida do desafio: 114,6'],['k1','Ao acordar: Venvanse + 2,2 g de potássio'],['alm','Almoço do cardápio (~75–80 g proteína)'],['multi','1ª refeição: 2 cáps. multivitamínico + 2,2 g de potássio'],['mg1','Meio da tarde: 1 cáps. magnésio','≥ 2 h após o multi'],['cam','Caminhada 30–45 min'],['treino','Treino Blue Fit — máquinas'],['jan','Jantar do cardápio (~60 g proteína) + 2,2 g de potássio'],['carb','Carboidratos < 20 g'],['mg2','Antes de dormir: 1 cáps. magnésio']]},
+     items:[['pesagem','Pesagem em jejum: 114,5 kg','08:47, em jejum, após evacuar · partida do desafio: 114,6'],['k1','Ao acordar: Venvanse + 2,2 g de potássio'],['alm','Almoço do cardápio (~75–80 g proteína)'],['multi','1ª refeição: 2 cáps. multivitamínico + 2,2 g de potássio'],['mg1','Meio da tarde: 1 cáps. magnésio','≥ 2 h após o multi'],['cam','Caminhada 30–45 min'],['treino','Treino Blue Fit — máquinas'],['jan','Jantar do cardápio (~40 g proteína + shake) + 2,2 g de potássio'],['carb','Carboidratos < 20 g'],['mg2','Antes de dormir: 1 cáps. magnésio']]},
     {d:15,dow:'Ter',title:'Come · jantar inicia o jejum de 36 h',meta:114.05,kind:'eat',tags:[['eat','🍗 Come'],['fast','⏳ Início do jejum']],
      items:[['pesagem','Pesagem da manhã','Meta: 114,05 kg'],['k1','Ao acordar: Venvanse + 2,2 g de potássio'],['alm','Almoço do cardápio'],['multi','1ª refeição: 2 cáps. multivitamínico + 2,2 g de potássio'],['mg1','Meio da tarde: 1 cáps. magnésio'],['cam','Caminhada 30–45 min'],['jan','Jantar + 2,2 g de potássio','O jejum de 36 h começa depois dele'],['carb','Carboidratos < 20 g'],['mg2','Antes de dormir: 1 cáps. magnésio']]},
     {d:16,dow:'Qua',title:'Jejum total',meta:113.5,kind:'fast',tags:[['fast','⏳ Jejum 36 h']],note:'Dia de jejum: sem multivitamínico.',
      items:[['pesagem','Pesagem da manhã','Meta: 113,5 kg'],['k1','Ao acordar: Venvanse + 2,2 g de potássio'],['agua','Água e sal ao longo do dia','Sódio conforme a pressão da manhã'],['k2','Potássio nos horários combinados','Sem multivitamínico hoje'],['mg1','Meio da tarde: 1 cáps. magnésio'],['cam','Caminhada 30–45 min'],['mg2','Antes de dormir: 1 cáps. magnésio']]},
-    {d:17,dow:'Qui',title:'Quebra o jejum no café + come',meta:112.95,kind:'eat',tags:[['fast','🏁 Fim do jejum'],['eat','🍗 Come']],note:'Quebra sem sair da cetose: proteína primeiro, menos de 10 g de carboidrato, nada doce.',
+    {d:17,dow:'Qui',title:'Quebra o jejum no café + come',meta:112.95,kind:'eat',tags:[['fast','🏁 Fim do jejum'],['eat','🍗 Come']],note:'Quebra sem sair da cetose: proteína primeiro, menos de 10 g de carboidrato, nada doce. Shake da Nutrata sem morango, junto de ovos ou peixe.',
      items:[['pesagem','Pesagem da manhã','Meta: 112,95 kg'],['k1','Ao acordar: Venvanse + 2,2 g de potássio'],['quebra','Café: quebrar o jejum com proteína primeiro','< 10 g de carboidrato, nada doce'],['multi','1ª refeição: 2 cáps. multivitamínico + 2,2 g de potássio'],['mg1','Meio da tarde: 1 cáps. magnésio'],['cam','Caminhada 30–45 min'],['jan','Jantar do cardápio + 2,2 g de potássio'],['carb','Carboidratos < 20 g'],['mg2','Antes de dormir: 1 cáps. magnésio']]},
     {d:18,dow:'Sex',title:'Come + treino + jantar leve até 19h',meta:112.4,kind:'train',tags:[['train','🏋️ Treino'],['eat','🌆 Jantar ~19h, pouco sal']],
      items:[['pesagem','Pesagem da manhã','Meta: 112,4 kg'],['k1','Ao acordar: Venvanse + 2,2 g de potássio'],['alm','Almoço do cardápio'],['multi','1ª refeição: 2 cáps. multivitamínico + 2,2 g de potássio'],['mg1','Meio da tarde: 1 cáps. magnésio'],['cam','Caminhada 30–45 min'],['treino','Treino Blue Fit — máquinas'],['jan','Jantar cedo (~19h), pouco volume, pouco sal + 2,2 g de potássio'],['carb','Carboidratos < 20 g'],['mg2','Antes de dormir: 1 cáps. magnésio']]},
